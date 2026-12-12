@@ -16,7 +16,7 @@ test:
 
 .PHONY: prod
 prod:
-	docker compose exec php php -versions
+	docker compose exec php php -version
 	docker compose exec php php-cs-fixer fix -vv
 	docker compose exec php ./vendor/bin/phpunit --coverage-text
 
